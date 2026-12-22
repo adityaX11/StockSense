@@ -11,6 +11,7 @@
 [![AI Service](https://img.shields.io/badge/AI%20%26%20RAG-FastAPI%20%2B%20LangChain-7C3AED?style=flat-square&logo=fastapi)](./ai-rag)
 [![Database](https://img.shields.io/badge/Database-MongoDB%20Atlas%20Vector%20Search-00ED64?style=flat-square&logo=mongodb)](./database)
 [![Deploy](https://img.shields.io/badge/Deploy-Vercel%20%2B%20Render-0F172A?style=flat-square&logo=vercel)](./render.yaml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)](./LICENSE)
 
 </div>
 
@@ -434,6 +435,12 @@ Ready-to-upload files are included in [`sample-docs/`](./sample-docs) for testin
 - **Groq `404 model_not_found`:** Check active models on your Groq account and update `GROQ_MODEL` in `ai-rag` (default: `qwen/qwen3.8-27b`).
 - **Hugging Face `HTTP 402` or DNS error:** Keep `EMBEDDING_PROVIDER=local_fastembed` to run `sentence-transformers/all-MiniLM-L6-v2` locally via ONNX with no billing card required.
 - **Cold start delay on Render Free tier:** Free web services sleep after 15 minutes of inactivity and take ~30–50 seconds to wake on the first request.
+
+---
+
+## License
+
+This project is licensed under the **MIT License** — see the [LICENSE](./LICENSE) file for details.
 
 ---
 
