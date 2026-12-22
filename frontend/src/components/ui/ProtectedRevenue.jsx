@@ -21,6 +21,7 @@ export default function ProtectedRevenue({
   const { revenueUnlocked, unlockRevenue, lockRevenue } = useAppStore();
   const [modalOpen, setModalOpen] = useState(false);
   const [password, setPassword] = useState("");
+  const [showPassword, setShowPassword] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
@@ -107,15 +108,26 @@ export default function ProtectedRevenue({
 
           <div className="space-y-1.5">
             <Label htmlFor="rev-password">Account Password</Label>
-            <Input
-              id="rev-password"
-              type="password"
-              autoFocus
-              required
-              placeholder="Enter your password"
-              value={password}
-              onChange={(e) => setPassword(e.target.value)}
-            />
+            <div className="relative">
+              <Input
+                id="rev-password"
+                type={showPassword ? "text" : "password"}
+                autoFocus
+                required
+                placeholder="Enter your password"
+                className="pr-10"
+                value={password}
+                onChange={(e) => setPassword(e.target.value)}
+              />
+              <button
+                type="button"
+                onClick={() => setShowPassword((v) => !v)}
+                aria-label={showPassword ? "Hide password" : "Show password"}
+                className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-md p-1 text-muted-foreground hover:bg-muted hover:text-foreground transition-colors"
+              >
+                {showPassword ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
+              </button>
+            </div>
           </div>
 
           <p className="flex items-center gap-1.5 text-[11px] text-muted-foreground">

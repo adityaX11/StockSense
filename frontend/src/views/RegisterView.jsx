@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { Warehouse, Loader2 } from "lucide-react";
+import { Warehouse, Loader2, Eye, EyeOff } from "lucide-react";
 import { Button, Card, Input, Label, Alert } from "@/components/ui/primitives";
 import { apiFetch, setStoredToken } from "@/lib/api-client";
 import { useAppStore } from "@/store/useAppStore";
@@ -16,6 +16,7 @@ export default function RegisterPage() {
     password: "",
   });
   const [loading, setLoading] = useState(false);
+  const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState("");
 
   async function handleSubmit(e) {
@@ -99,15 +100,26 @@ export default function RegisterPage() {
           </div>
           <div className="space-y-1.5">
             <Label htmlFor="password">Password (min 8 chars)</Label>
-            <Input
-              id="password"
-              type="password"
-              required
-              minLength={8}
-              placeholder="••••••••"
-              value={form.password}
-              onChange={(e) => setForm({ ...form, password: e.target.value })}
-            />
+            <div className="relative">
+              <Input
+                id="password"
+                type={showPassword ? "text" : "password"}
+                required
+                minLength={8}
+                placeholder="••••••••"
+                className="pr-10"
+                value={form.password}
+                onChange={(e) => setForm({ ...form, password: e.target.value })}
+              />
+              <button
+                type="button"
+                onClick={() => setShowPassword((v) => !v)}
+                aria-label={showPassword ? "Hide password" : "Show password"}
+                className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-md p-1 text-muted-foreground hover:bg-muted hover:text-foreground transition-colors"
+              >
+                {showPassword ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
+              </button>
+            </div>
           </div>
           <Button type="submit" className="w-full h-10 mt-2" disabled={loading}>
             {loading && <Loader2 className="h-4 w-4 animate-spin" />}
