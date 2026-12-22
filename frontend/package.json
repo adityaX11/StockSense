@@ -1,0 +1,35 @@
+{
+  "name": "stocksense-frontend",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "StockSense React + Vite + Tailwind + Shadcn-style UI + React Router DOM + Zustand + Axios + Recharts frontend.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-markdown": "^10.1.0",
+    "react-router-dom": "^7.1.5",
+    "recharts": "^2.15.1",
+    "remark-gfm": "^4.0.1",
+    "stocksense-mern-rag": "file:..",
+    "tailwind-merge": "^3.0.1",
+    "tailwindcss-animate": "^1.0.7",
+    "zustand": "^5.0.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.1.0"
+  }
+}

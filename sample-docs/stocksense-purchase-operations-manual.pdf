@@ -1,0 +1,101 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 5 0 R 7 0 R ] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3579 >>
+stream
+0.145 0.388 0.922 rg 0 806 595 36 re f
+BT /F2 11 Tf 1 1 1 rg 42 820 Td (PURCHASE & GODOWN OPERATIONS MANUAL) Tj ET
+BT /F1 9 Tf 0.85 0.91 1 rg 490 820 Td (Page 1 of 2) Tj ET
+BT /F2 17 Tf 0.07 0.09 0.15 rg 42 776.0 Td (PURCHASE & GODOWN OPERATIONS MANUAL) Tj ET
+BT /F1 10 Tf 0.35 0.40 0.48 rg 42 756.0 Td (Standard Operating Procedure \(SOP-OPS-04\) | Replenishment, Transfers & Vendor Matrix) Tj ET
+0.82 0.85 0.90 RG 0.8 w 42 744.0 m 553 744.0 l S
+BT /F2 13 Tf 0.10 0.25 0.65 rg 42 716.0 Td (1. Standard Replenishment Formula) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 42 698.0 Td (Before raising any purchase order, buyers must review live StockSense inventory balances,) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 42 684.5 Td (reserved stock, incoming ordered POs, 30-day sales velocity, supplier MOQ, and lead time.) Tj ET
+BT /F2 9.5 Tf 0.15 0.18 0.24 rg 46 667.0 Td (Recommended Reorder Qty = max\(Supplier MOQ, \(Avg Daily Sales x \(Lead Time Days + 7 Safety) Tj ET
+BT /F2 9.5 Tf 0.15 0.18 0.24 rg 46 653.0 Td (Days\)\) - \(Available Stock + On-Order PO Qty\)\)) Tj ET
+BT /F2 10.5 Tf 0.10 0.12 0.18 rg 42 625.0 Td (Example Calculation - Aashirvaad Chakki Atta \(GRN-ATTA-10\)) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 610.0 Td (*  If total available stock across Mumbai and Delhi godowns drops below the Reorder Point) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 596.5 Td (    \(30 bags\), verify incoming PO-IND-2026-102 status first.) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 581.0 Td (*  Respect Sharma Agro's MOQ of 25 bags and evaluate whether ordering 50 bags unlocks the) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 567.5 Td (    4% mandi volume discount and covers the INR 50,000 MOV threshold.) Tj ET
+BT /F2 13 Tf 0.10 0.25 0.65 rg 42 536.0 Td (2. Inter-Godown Stock Transfer SOP) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 518.0 Td (*  Check whether excess stock exists in another regional godown \(for example shifting) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 504.5 Td (    Basmati Rice from Mumbai Bhiwandi to Delhi Okhla\) before raising a new external) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 491.0 Td (    purchase order.) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 475.5 Td (*  Always create a Stock Transfer record inside StockSense \(/dashboard/transfers\) so) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 462.0 Td (    atomic TRANSFER_OUT and TRANSFER_IN ledger entries remain balanced.) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 446.5 Td (*  Generate a valid GST e-Way bill whenever the transferred stock value exceeds INR) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 433.0 Td (    50,000 between godowns.) Tj ET
+BT /F2 13 Tf 0.10 0.25 0.65 rg 42 401.5 Td (3. Cycle Counting & Shrinkage Tolerance) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 383.5 Td (*  Fast-moving staples \(Atta, Basmati Rice, Toor Dal, Sugar, Edible Oils\): Weekly) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 370.0 Td (    physical cycle count every Monday morning.) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 354.5 Td (*  Cold store & batch-tracked FMCG \(Ghee, Biscuits, Noodles\): Bi-weekly expiry audit) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 341.0 Td (    verifying FEFO shelf placement.) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 325.5 Td (*  Shrinkage Tolerance: Variance above 0.5% of SKU quantity must be investigated and) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 312.0 Td (    documented with an ADJUSTMENT reason code.) Tj ET
+0.88 0.90 0.93 RG 0.5 w 42 42 m 553 42 l S
+BT /F1 8 Tf 0.45 0.50 0.56 rg 42 29 Td (StockSense Organizational Knowledge Base - Confidential Business Record \(India Region\)) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2371 >>
+stream
+0.145 0.388 0.922 rg 0 806 595 36 re f
+BT /F2 11 Tf 1 1 1 rg 42 820 Td (PURCHASE & GODOWN OPERATIONS MANUAL) Tj ET
+BT /F1 9 Tf 0.85 0.91 1 rg 490 820 Td (Page 2 of 2) Tj ET
+BT /F2 13 Tf 0.10 0.25 0.65 rg 42 770.0 Td (4. Preferred Indian Vendor & Godown Allocation) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 752.0 Td (*  Sharma Agro & Flour Mills \(Navi Mumbai\) -> Lead: 5d | Net 15 | Primary for GRN-) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 738.5 Td (    ATTA-10, GRN-RICE-25, SUG-M30-50, GRN-POHA-10 -> MUM-GDN-01.) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 723.0 Td (*  Kaveri Pulses & Grains Pvt Ltd \(Pune\) -> Lead: 6d | Net 30 | Primary for DAL-TOOR-30,) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 709.5 Td (    DAL-CHNA-30 -> DEL-MND-02 & MUM-GDN-01.) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 694.0 Td (*  Gujarat Oil & Dairy Traders \(Ahmedabad\) -> Lead: 7d | Net 15 | Primary for OIL-) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 680.5 Td (    SUNF-15, OIL-MUST-15, OIL-GHEE-5L -> MUM-GDN-01 & BLR-CLD-03.) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 665.0 Td (*  Bharat Spice & FMCG Depot \(New Delhi\) -> Lead: 4d | Net 15 | Primary for SPC-HALD-10,) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 651.5 Td (    SPC-DHAN-10, FMC-TEA-5KG, FMC-DETG-20, FMC-SOAP-72, FMC-BISC-48, FMC-NOOD-72.) Tj ET
+BT /F2 13 Tf 0.10 0.25 0.65 rg 42 620.0 Td (5. Daily Operations Checklist) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 602.0 Td (*  09:00 AM - Review unread Out of Stock and Low Stock notifications in StockSense.) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 586.5 Td (*  10:00 AM - Inspect Expiry Alerts \(<20 days\) in Bengaluru Yeshwanthpur Cold Store and) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 573.0 Td (    apply FEFO clearance tags.) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 557.5 Td (*  02:00 PM - Receive arriving purchase orders via /dashboard/purchases and log any) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 544.0 Td (    damaged/leaking tins immediately.) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 528.5 Td (*  05:00 PM - Reconcile daily GST sales invoices and run Smart Business Assistant check) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 50 515.0 Td (    for next-day restock priorities.) Tj ET
+0.88 0.90 0.93 RG 0.5 w 42 42 m 553 42 l S
+BT /F1 8 Tf 0.45 0.50 0.56 rg 42 29 Td (StockSense Organizational Knowledge Base - Confidential Business Record \(India Region\)) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000129 00000 n 
+0000000199 00000 n 
+0000000274 00000 n 
+0000000410 00000 n 
+0000004041 00000 n 
+0000004177 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+6600
+%%EOF

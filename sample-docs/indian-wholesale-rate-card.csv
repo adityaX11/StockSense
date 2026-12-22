@@ -1,0 +1,17 @@
+SKU,ProductName,Supplier,CostINR,MRP_INR,MOQ,LeadTimeDays,PreferredGodown,Notes
+GRN-ATTA-10,Aashirvaad Chakki Atta 10 kg Bag,Sharma Agro & Flour Mills,390,455,25,5,MUM-GDN-01,Low stock - urgent reorder
+GRN-RICE-25,India Gate Basmati Rice 25 kg Bag,Sharma Agro & Flour Mills,2150,2490,20,5,MUM-GDN-01,4% discount on 50+ bags
+SUG-M30-50,White Sugar M-30 Grade 50 kg Sack,Sharma Agro & Flour Mills,2050,2290,20,5,MUM-GDN-01,Out of stock - order immediately
+GRN-POHA-10,Thick Indori Poha 10 kg Sack,Sharma Agro & Flour Mills,460,540,15,5,MUM-GDN-01,Slow-moving stock - trade scheme
+DAL-TOOR-30,Desi Arhar Toor Dal 30 kg Bag,Kaveri Pulses & Grains Pvt Ltd,4050,4560,15,6,DEL-MND-02,High demand unpolished dal
+DAL-CHNA-30,Chana Dal Unpolished 30 kg Bag,Kaveri Pulses & Grains Pvt Ltd,2350,2680,15,6,MUM-GDN-01,Net 30 credit terms
+OIL-SUNF-15,Refined Sunflower Oil 15 L Tin,Gujarat Oil & Dairy Traders,1720,1960,15,7,MUM-GDN-01,Check for leakage on unload
+OIL-MUST-15,Kachi Ghani Mustard Oil 15 L Tin,Gujarat Oil & Dairy Traders,1850,2120,15,7,DEL-MND-02,Strong North India demand
+OIL-GHEE-5L,Pure Cow Desi Ghee 5 L Jar,Gujarat Oil & Dairy Traders,2650,3090,10,7,BLR-CLD-03,Batch expiry tracked strictly
+SPC-HALD-10,Salem Turmeric Haldi Powder 10 kg,Bharat Spice & FMCG Depot,1450,1750,10,4,MUM-GDN-01,Low stock alert
+SPC-DHAN-10,Coriander Powder Dhania 10 kg Bag,Bharat Spice & FMCG Depot,1320,1580,10,4,MUM-GDN-01,Regular mover
+FMC-TEA-5KG,Assam CTC Gold Tea 5 kg Pack,Bharat Spice & FMCG Depot,1180,1420,12,4,MUM-GDN-01,Fast moving beverage SKU
+FMC-DETG-20,Surf Excel Wholesale Case 20x1 kg,Bharat Spice & FMCG Depot,2240,2580,10,4,MUM-GDN-01,Slow-moving bulk carton
+FMC-SOAP-72,Lifebuoy Bath Soap Case 72 pcs,Bharat Spice & FMCG Depot,1680,1980,10,4,MUM-GDN-01,Out of stock - draft PO ready
+FMC-BISC-48,Parle-G Gold Carton 48 Packs,Bharat Spice & FMCG Depot,920,1080,20,4,BLR-CLD-03,Expired batch - quarantine
+FMC-NOOD-72,Maggi Masala Noodles 72 Pack Case,Bharat Spice & FMCG Depot,890,1050,15,4,BLR-CLD-03,Expiring within 22 days

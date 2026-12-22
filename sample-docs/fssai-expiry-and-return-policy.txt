@@ -1,0 +1,19 @@
+INDIAN GROCERY WHOLESALE — FSSAI, EXPIRY & RETURN POLICY (v3.0)
+
+Effective Date: April 1, 2026
+Region: India (INR) — Mumbai Bhiwandi, Delhi Okhla & Bengaluru Yeshwanthpur Godowns
+
+1. FSSAI SHELF-LIFE & FEFO POLICY
+- All packaged FMCG, ghee, biscuits, spices, and noodles MUST be dispatched under FEFO (First Expired, First Out).
+- Stock with fewer than 20 days remaining shelf life must be flagged as EXPIRY_ALERT and offered at a 15% wholesale clearance discount to institutional buyers.
+- Expired food batches (past Best Before / Expiry Date) must NEVER be billed or dispatched to kirana shops or supermarkets. Quarantine immediately in the annex, record a DAMAGE stock transaction, and submit a credit note claim to the distributor within 7 days.
+
+2. KIRANA & RETAILER RETURN RULES
+- Dry grains, dals, and unopened edible oil tins may be returned within 10 business days of GST invoice date if sealed and undamaged.
+- Leaking edible oil tins must be photographed upon unloading for 100% replacement by Gujarat Oil & Dairy Traders.
+- Slow-moving items with zero movement for 45+ days (e.g., excess Poha sacks or detergent cartons) may receive a 10% trade scheme discount with Manager approval.
+
+3. PURCHASE ORDER APPROVAL THRESHOLDS
+- Managers may release POs up to INR 50,000 directly.
+- POs exceeding INR 50,000 require Admin approval before dispatch to the mill or distributor.
+- Always verify supplier MOQ and lead time before confirming a replenishment PO.

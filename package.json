@@ -1,0 +1,19 @@
+{
+  "name": "stocksense-mern-rag",
+  "version": "2.0.0",
+  "private": true,
+  "description": "StockSense 3-service MERN Stack + Python FastAPI LangChain RAG platform.",
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "start:backend": "npm --prefix backend run start",
+    "test:backend": "npm --prefix backend test",
+    "atlas:indexes": "node database/indexes/setup-atlas-indexes.mjs",
+    "seed": "node database/seeds/seed.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "mongoose": "^9.13.6"
+  }
+}
